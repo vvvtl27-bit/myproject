@@ -1,0 +1,1 @@
+"Q1:What is Java?\nA1: Java is a programming language." 
